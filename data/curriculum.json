@@ -1,0 +1,2793 @@
+{
+  "metadata": {
+    "title": "四县客语日常听力",
+    "dialect": "四县腔",
+    "region": "台湾",
+    "pinyinSystem": "臺灣客語拼音方案，标本调。ˊ 阴平，ˇ 阳平，ˋ 上声或阴入，无符号为去声或阳入。入声以 b、d、g 收尾。",
+    "sources": [
+      {
+        "id": "HAC115",
+        "attribution": "客家委員會・哈客網路學院，115 年度客語能力認證基礎級暨初級詞彙音檔（四縣腔），节选、调音及转码。",
+        "audioUrl": "https://elearning.hakka.gov.tw/hakka/files/downloads/766.zip",
+        "textUrl": "https://elearning.hakka.gov.tw/hakka/files/downloads/761.ods",
+        "creditsUrl": "https://elearning.hakka.gov.tw/hakka/files/downloads/764.pdf",
+        "licenseNotice": "https://elearning.hakka.gov.tw/hakka/mooc/privacy.php#open-data",
+        "license": "网站通告 CC BY 4.0，有例外。纸本另标 BY-NC-ND，详见 AUDIO_AUDIT.md。"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "id": "s01",
+      "title": "身体不舒服与看病"
+    },
+    {
+      "id": "s02",
+      "title": "寒暄与认识朋友"
+    },
+    {
+      "id": "s03",
+      "title": "吃饭与点菜"
+    },
+    {
+      "id": "s04",
+      "title": "家人和家里事"
+    },
+    {
+      "id": "s05",
+      "title": "购物与数量"
+    },
+    {
+      "id": "s06",
+      "title": "问路与出行"
+    },
+    {
+      "id": "s07",
+      "title": "天气与穿衣"
+    },
+    {
+      "id": "s08",
+      "title": "提醒、求助与回应"
+    },
+    {
+      "id": "s09",
+      "title": "时间与安排"
+    },
+    {
+      "id": "s10",
+      "title": "高频核心词入耳包"
+    }
+  ],
+  "listeningPrimer": [
+    "先关掉文字听一遍，只判断谁在说谁。𠊎 ngaiˇ 是我，佢 giˇ 是他或她。再看字核对。",
+    "普通话的我没有明显鼻音开头。听𠊎 ngaiˇ 时留意开头的 ng，跟吾 ngaˊ（我的）交替练。",
+    "你在这些录音里常缩成 nˇ。把它和双唇闭合的毋 mˇ（不）放回句中，听后面是动作还是会、是。",
+    "普通话的是常对应係 he。交替听係和毋係，专门找前面的短鼻音，再判断肯定或否定。",
+    "听到無 moˇ 先别急着翻译。在句首常表示没有，在好無、係無的末尾通常是在问对方。",
+    "食 siid、日 ngidˋ、屋 vugˋ 都收得很短。留意末尾突然停住的感觉，别等普通话那样的长元音。",
+    "把哪位 nai vi 当成一个问地点的词来听。碰到哪久 nai giuˋ 则改找时间线索。",
+    "第一遍猜大意，第二遍找关键词，看译文后再盲听。隔天把相似句打乱，试着不看字说出意思。"
+  ],
+  "items": [
+    {
+      "id": "s01_01",
+      "scenarioId": "s01",
+      "kind": "sentence",
+      "audioFile": "audio/s01_01.mp3",
+      "durationSec": 1.99,
+      "sha256": "9752c7cee450a6f268a246974dd00fd820366e92824cc028e20e4d7d496f1c47",
+      "sourceRef": "HAC115",
+      "sourceTrack": "01-001-010.mp3",
+      "sourceEntry": "1-1",
+      "sourceRangeSec": [
+        36.0,
+        37.99
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "略略仔發燒。",
+      "pinyin": "liog liog eˋ fadˋ seuˊ",
+      "mandarin": "有点发烧。",
+      "listeningTip": "「略略仔」表示“有点”。发烧前的三个音表示程度轻。",
+      "keywords": [
+        {
+          "hakka": "略略仔",
+          "pinyin": "liog liog eˋ",
+          "mandarin": "有点"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s01_02",
+      "scenarioId": "s01",
+      "kind": "sentence",
+      "audioFile": "audio/s01_02.mp3",
+      "durationSec": 2.38,
+      "sha256": "ebb48cbcb426f43585efe38b90cfa04ded583261009a0c4983d61d115e37b2d4",
+      "sourceRef": "HAC115",
+      "sourceTrack": "01-001-010.mp3",
+      "sourceEntry": "1-3",
+      "sourceRangeSec": [
+        52.28,
+        54.66
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "醫院在車頭附近。",
+      "pinyin": "iˊ ien di caˊ teuˇ fu kiunˊ",
+      "mandarin": "医院在车站附近。",
+      "listeningTip": "「車頭」表示“车站”。听到车头先想到车站。",
+      "keywords": [
+        {
+          "hakka": "車頭",
+          "pinyin": "caˊ teuˇ",
+          "mandarin": "车站"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s01_03",
+      "scenarioId": "s01",
+      "kind": "sentence",
+      "audioFile": "audio/s01_03.mp3",
+      "durationSec": 3.63,
+      "sha256": "2ecbe0313c7615db8771481f7deaccbd662732637ff99271dd2333ca64c26e26",
+      "sourceRef": "HAC115",
+      "sourceTrack": "01-001-010.mp3",
+      "sourceEntry": "1-5",
+      "sourceRangeSec": [
+        77.41,
+        81.04
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "今晡日先生無同人看病。",
+      "pinyin": "gimˊ buˊ ngidˋ xinˊ sangˊ moˇ tungˇ nginˇ kon piang",
+      "mandarin": "今天医生不给人看病。",
+      "listeningTip": "「先生」表示“医生”。在看病语境里指医生。",
+      "keywords": [
+        {
+          "hakka": "先生",
+          "pinyin": "xinˊ sangˊ",
+          "mandarin": "医生"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s01_04",
+      "scenarioId": "s01",
+      "kind": "sentence",
+      "audioFile": "audio/s01_04.mp3",
+      "durationSec": 2.57,
+      "sha256": "b0ae911db68faed0cabe9aab217bd37ffe6ba5a3d88fe590bfb5e4bbf45d26af",
+      "sourceRef": "HAC115",
+      "sourceTrack": "01-001-010.mp3",
+      "sourceEntry": "1-10",
+      "sourceRangeSec": [
+        129.22,
+        131.79
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "歸日仔頭那痛。",
+      "pinyin": "guiˊ ngidˋ eˋ teuˇ naˇ tung",
+      "mandarin": "头疼了一整天。",
+      "listeningTip": "「歸日仔」表示“一整天”。句首交代持续多久。",
+      "keywords": [
+        {
+          "hakka": "歸日仔",
+          "pinyin": "guiˊ ngidˋ eˋ",
+          "mandarin": "一整天"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s01_05",
+      "scenarioId": "s01",
+      "kind": "sentence",
+      "audioFile": "audio/s01_05.mp3",
+      "durationSec": 3.01,
+      "sha256": "ea5b00d25ad503555daa14ae43b4d4ddd9b93e99d860c0afaeac1059bbe22004",
+      "sourceRef": "HAC115",
+      "sourceTrack": "01-001-010.mp3",
+      "sourceEntry": "1-2",
+      "sourceRangeSec": [
+        42.61,
+        45.62
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "做護理師，愛有耐心。",
+      "pinyin": "zo fu liˊ siiˊ oi iuˊ nai ximˊ",
+      "mandarin": "当护士要有耐心。",
+      "listeningTip": "「愛」表示“要”。放在有前面表示需要。",
+      "keywords": [
+        {
+          "hakka": "愛",
+          "pinyin": "oi",
+          "mandarin": "要"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s01_06",
+      "scenarioId": "s01",
+      "kind": "sentence",
+      "audioFile": "audio/s01_06.mp3",
+      "durationSec": 2.93,
+      "sha256": "c1ee2d190ec2f8c0f3ddff5344b031ebd1eae007df7cb911f2cf30e28a654f22",
+      "sourceRef": "HAC115",
+      "sourceTrack": "03-021-030.mp3",
+      "sourceEntry": "3-29",
+      "sourceRangeSec": [
+        119.83,
+        122.76
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "天時轉寒，緊流鼻。",
+      "pinyin": "tienˊ siiˇ zonˋ honˇ ginˋ liuˇ pi",
+      "mandarin": "天冷了，鼻涕流个不停。",
+      "listeningTip": "「緊」表示“一直”。后接动作表示持续。",
+      "keywords": [
+        {
+          "hakka": "緊",
+          "pinyin": "ginˋ",
+          "mandarin": "一直"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s01_07",
+      "scenarioId": "s01",
+      "kind": "sentence",
+      "audioFile": "audio/s01_07.mp3",
+      "durationSec": 2.06,
+      "sha256": "41c1a01ef3dbd52c43b8b4d326d4e0f0c64149c3b68e80a46726c22f5132db6b",
+      "sourceRef": "HAC115",
+      "sourceTrack": "05-001-010.mp3",
+      "sourceEntry": "5-2",
+      "sourceRangeSec": [
+        28.41,
+        30.47
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "若手仰恁冰？",
+      "pinyin": "ngiaˊ suˋ ngiongˋ anˋ benˊ",
+      "mandarin": "你的手怎么这么冰？",
+      "listeningTip": "「若」表示“你的”。一个音就表示你的。",
+      "keywords": [
+        {
+          "hakka": "若",
+          "pinyin": "ngiaˊ",
+          "mandarin": "你的"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s01_08",
+      "scenarioId": "s01",
+      "kind": "sentence",
+      "audioFile": "audio/s01_08.mp3",
+      "durationSec": 2.97,
+      "sha256": "9a6823de663c7d8dde8762dddecdabac2471ffe30ac7602d1acdf8992263281e",
+      "sourceRef": "HAC115",
+      "sourceTrack": "16-001-010.mp3",
+      "sourceEntry": "16-6",
+      "sourceRangeSec": [
+        49.01,
+        51.98
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "這藥仔一日食三到。",
+      "pinyin": "iaˋ iog eˋ idˋ ngidˋ siid samˊ do",
+      "mandarin": "这药一天吃三次。",
+      "listeningTip": "「到」表示“次”。数字后面表示次数。",
+      "keywords": [
+        {
+          "hakka": "到",
+          "pinyin": "do",
+          "mandarin": "次"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s02_01",
+      "scenarioId": "s02",
+      "kind": "sentence",
+      "audioFile": "audio/s02_01.mp3",
+      "durationSec": 2.97,
+      "sha256": "63e5009433a90469eeea64f2827c481509291326b8821b20a2bc7477d2125132",
+      "sourceRef": "HAC115",
+      "sourceTrack": "02-001-010.mp3",
+      "sourceEntry": "2-1",
+      "sourceRangeSec": [
+        16.05,
+        19.02
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "食飽夜來去散步好無？",
+      "pinyin": "siid bauˋ ia loiˇ hi san pu hoˋ moˇ",
+      "mandarin": "吃完晚饭去散步好吗？",
+      "listeningTip": "「食飽夜」表示“吃完晚饭”。末尾好無在征求意见。",
+      "keywords": [
+        {
+          "hakka": "食飽夜",
+          "pinyin": "siid bauˋ ia",
+          "mandarin": "吃完晚饭"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s02_02",
+      "scenarioId": "s02",
+      "kind": "sentence",
+      "audioFile": "audio/s02_02.mp3",
+      "durationSec": 3.43,
+      "sha256": "130d7f0acf1248cc1885370f23d8198e47236ff349f64f01d1515b39b020bcc2",
+      "sourceRef": "HAC115",
+      "sourceTrack": "02-001-010.mp3",
+      "sourceEntry": "2-6",
+      "sourceRangeSec": [
+        71.26,
+        74.69
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "恁久無來，你還記得路無？",
+      "pinyin": "anˋ giuˋ moˇ loiˇ nˇ hanˇ gi dedˋ lu moˇ",
+      "mandarin": "好久没来了，你还记得路吗？",
+      "listeningTip": "「恁久」表示“这么久”。听句末的無判断是在提问。",
+      "keywords": [
+        {
+          "hakka": "恁久",
+          "pinyin": "anˋ giuˋ",
+          "mandarin": "这么久"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s02_03",
+      "scenarioId": "s02",
+      "kind": "sentence",
+      "audioFile": "audio/s02_03.mp3",
+      "durationSec": 3.25,
+      "sha256": "019abe91aa1536dcbd2aa65cbdb2a26eb4e48363190824443872cf3e82ca56b7",
+      "sourceRef": "HAC115",
+      "sourceTrack": "05-061-067.mp3",
+      "sourceEntry": "5-66",
+      "sourceRangeSec": [
+        44.18,
+        47.43
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "你係講真个抑講假个？",
+      "pinyin": "nˇ he gongˋ ziinˊ ge ia gongˋ gaˋ ge",
+      "mandarin": "你说的是真话还是假话？",
+      "listeningTip": "「抑」表示“还是”。前后两个講引出两个选项。",
+      "keywords": [
+        {
+          "hakka": "抑",
+          "pinyin": "ia",
+          "mandarin": "还是"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s02_04",
+      "scenarioId": "s02",
+      "kind": "sentence",
+      "audioFile": "audio/s02_04.mp3",
+      "durationSec": 2.27,
+      "sha256": "0d189561bd6c0deedcd64dc8594ce7d8ddd22af2505c2d4772c63445db73b5d8",
+      "sourceRef": "HAC115",
+      "sourceTrack": "06-031-037.mp3",
+      "sourceEntry": "6-33",
+      "sourceRangeSec": [
+        35.96,
+        38.23
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "若倈仔安到麼个名？",
+      "pinyin": "ngiaˊ lai eˋ onˊ do maˋ ge miangˇ",
+      "mandarin": "你儿子叫什么名字？",
+      "listeningTip": "「安到」表示“叫作”。后面接名字或疑问词。",
+      "keywords": [
+        {
+          "hakka": "安到",
+          "pinyin": "onˊ do",
+          "mandarin": "叫作"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s02_05",
+      "scenarioId": "s02",
+      "kind": "sentence",
+      "audioFile": "audio/s02_05.mp3",
+      "durationSec": 2.06,
+      "sha256": "f16bf23535736543ab82778818921ea4d87459da00a9924111bbfd7689d2c1b7",
+      "sourceRef": "HAC115",
+      "sourceTrack": "06-031-037.mp3",
+      "sourceEntry": "6-37",
+      "sourceRangeSec": [
+        91.03,
+        93.09
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "有閒正來尞！",
+      "pinyin": "iuˊ hanˇ zang loiˇ liau",
+      "mandarin": "有空再来玩啊！",
+      "listeningTip": "「正來尞」表示“再来玩”。听到这三个音常是在道别。",
+      "keywords": [
+        {
+          "hakka": "正來尞",
+          "pinyin": "zang loiˇ liau",
+          "mandarin": "再来玩"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s02_06",
+      "scenarioId": "s02",
+      "kind": "sentence",
+      "audioFile": "audio/s02_06.mp3",
+      "durationSec": 2.56,
+      "sha256": "9baa2d4f93bf88c75828056c42f81959c6f4553e1c28033359b4d7fb8a10cd97",
+      "sourceRef": "HAC115",
+      "sourceTrack": "13-011-020.mp3",
+      "sourceEntry": "13-11",
+      "sourceRangeSec": [
+        3.6,
+        6.16
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "厥客話講到十分好。",
+      "pinyin": "giaˊ hagˋ fa gongˋ do siib funˊ hoˋ",
+      "mandarin": "他客家话说得很好。",
+      "listeningTip": "「厥」表示“他的”。句首表示谁的。",
+      "keywords": [
+        {
+          "hakka": "厥",
+          "pinyin": "giaˊ",
+          "mandarin": "他的"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s02_07",
+      "scenarioId": "s02",
+      "kind": "sentence",
+      "audioFile": "audio/s02_07.mp3",
+      "durationSec": 3.21,
+      "sha256": "69bcd998a1e29abf4e6ec53a441eebb2aa75820df2d9f75567a17b95d99e7ae7",
+      "sourceRef": "HAC115",
+      "sourceTrack": "17-001-010.mp3",
+      "sourceEntry": "17-10",
+      "sourceRangeSec": [
+        109.02,
+        112.23
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "聽講你著大獎，有影無？",
+      "pinyin": "tangˊ gongˋ nˇ cog tai jiongˋ iuˊ iangˋ moˇ",
+      "mandarin": "听说你中了大奖，是真的吗？",
+      "listeningTip": "「有影無」表示“真的吗”。句尾三个音用来求证。",
+      "keywords": [
+        {
+          "hakka": "有影無",
+          "pinyin": "iuˊ iangˋ moˇ",
+          "mandarin": "真的吗"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s02_08",
+      "scenarioId": "s02",
+      "kind": "sentence",
+      "audioFile": "audio/s02_08.mp3",
+      "durationSec": 1.87,
+      "sha256": "3b40af865bdfdce0c11f32a67747585f33a84badb6c503e86aa4d821a1299bf9",
+      "sourceRef": "HAC115",
+      "sourceTrack": "17-001-010.mp3",
+      "sourceEntry": "17-6",
+      "sourceRangeSec": [
+        69.38,
+        71.25
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "佢係吾同學。",
+      "pinyin": "giˇ he ngaˊ tungˇ hog",
+      "mandarin": "他是我的同学。",
+      "listeningTip": "「吾」表示“我的”。跟在係后面表示所属。",
+      "keywords": [
+        {
+          "hakka": "吾",
+          "pinyin": "ngaˊ",
+          "mandarin": "我的"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s03_01",
+      "scenarioId": "s03",
+      "kind": "sentence",
+      "audioFile": "audio/s03_01.mp3",
+      "durationSec": 4.04,
+      "sha256": "ef6c365ecb3bf11210de6a97613519276a519e79b36e197ec47036e7384fbbbf",
+      "sourceRef": "HAC115",
+      "sourceTrack": "02-011-017.mp3",
+      "sourceEntry": "2-14",
+      "sourceRangeSec": [
+        34.32,
+        38.36
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "正餐愛食飽，莫緊食點心。",
+      "pinyin": "ziin conˊ oi siid bauˋ mog ginˋ siid diamˋ ximˊ",
+      "mandarin": "正餐要吃饱，别老吃点心。",
+      "listeningTip": "「莫」表示“别”。后半句转为劝阻。",
+      "keywords": [
+        {
+          "hakka": "莫",
+          "pinyin": "mog",
+          "mandarin": "别"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s03_02",
+      "scenarioId": "s03",
+      "kind": "sentence",
+      "audioFile": "audio/s03_02.mp3",
+      "durationSec": 2.52,
+      "sha256": "66734e1b59401ecbe18d7399fa8374d8d91008990869a8e8d8869137c244a530",
+      "sourceRef": "HAC115",
+      "sourceTrack": "03-001-010.mp3",
+      "sourceEntry": "3-9",
+      "sourceRangeSec": [
+        124.99,
+        127.51
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "同這包餅仔打開來食。",
+      "pinyin": "tungˇ iaˋ bauˊ biangˋ eˋ daˋ koiˊ loiˇ siid",
+      "mandarin": "把这包饼干打开来吃。",
+      "listeningTip": "「同」表示“把”。这里把物品提到动作前面。",
+      "keywords": [
+        {
+          "hakka": "同",
+          "pinyin": "tungˇ",
+          "mandarin": "把"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s03_03",
+      "scenarioId": "s03",
+      "kind": "sentence",
+      "audioFile": "audio/s03_03.mp3",
+      "durationSec": 2.41,
+      "sha256": "78b212937c35e93e73ba9ba9ce71ad32ba02cac1d7f70a06e66a4c3e2755e299",
+      "sourceRef": "HAC115",
+      "sourceTrack": "07-001-010.mp3",
+      "sourceEntry": "7-10",
+      "sourceRangeSec": [
+        82.3,
+        84.71
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "下晝頭有點心好食。",
+      "pinyin": "haˊ zu teuˇ iuˊ diamˋ ximˊ hoˋ siid",
+      "mandarin": "下午有点心吃。",
+      "listeningTip": "「下晝頭」表示“下午”。末尾的头跟前两个音一起听。",
+      "keywords": [
+        {
+          "hakka": "下晝頭",
+          "pinyin": "haˊ zu teuˇ",
+          "mandarin": "下午"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s03_04",
+      "scenarioId": "s03",
+      "kind": "sentence",
+      "audioFile": "audio/s03_04.mp3",
+      "durationSec": 3.12,
+      "sha256": "428ff1aacaf4f9685e5f2fcffe7291a6d523c72923ad1afe583eab4e691d5402",
+      "sourceRef": "HAC115",
+      "sourceTrack": "07-011-020.mp3",
+      "sourceEntry": "7-20",
+      "sourceRangeSec": [
+        78.26,
+        81.38
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "鹽放恁多，毋使錢係無？",
+      "pinyin": "iamˇ biong anˋ doˊ mˇ siiˋ qienˇ he moˇ",
+      "mandarin": "放这么多盐，盐不要钱吗？",
+      "listeningTip": "「毋使」表示“不用”。句尾係無有反问语气。",
+      "keywords": [
+        {
+          "hakka": "毋使",
+          "pinyin": "mˇ siiˋ",
+          "mandarin": "不用"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s03_05",
+      "scenarioId": "s03",
+      "kind": "sentence",
+      "audioFile": "audio/s03_05.mp3",
+      "durationSec": 2.83,
+      "sha256": "4cd53b95deec4782a339322bf51becaecb08073685e28cd61b30d61c11e2d4d1",
+      "sourceRef": "HAC115",
+      "sourceTrack": "07-021-030.mp3",
+      "sourceEntry": "7-26",
+      "sourceRangeSec": [
+        58.86,
+        61.69
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "你當晝愛食飯抑係食麵？",
+      "pinyin": "nˇ dongˊ zu oi siid fan ia he siid mien",
+      "mandarin": "你中午想吃饭还是吃面？",
+      "listeningTip": "「抑係」表示“还是”。留意两个食之间的选择词。",
+      "keywords": [
+        {
+          "hakka": "抑係",
+          "pinyin": "ia he",
+          "mandarin": "还是"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s03_06",
+      "scenarioId": "s03",
+      "kind": "sentence",
+      "audioFile": "audio/s03_06.mp3",
+      "durationSec": 2.63,
+      "sha256": "0b05ec94ce2eae413b9a61b082ed74af2a094643fc64be5dc532054fde0d5206",
+      "sourceRef": "HAC115",
+      "sourceTrack": "07-041-050.mp3",
+      "sourceEntry": "7-45",
+      "sourceRangeSec": [
+        48.77,
+        51.4
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "拿碗公來裝湯。",
+      "pinyin": "naˊ vonˋ gungˊ loiˇ zongˊ tongˊ",
+      "mandarin": "拿大碗来盛汤。",
+      "listeningTip": "「碗公」表示“大碗”。第二个音提示尺寸大。",
+      "keywords": [
+        {
+          "hakka": "碗公",
+          "pinyin": "vonˋ gungˊ",
+          "mandarin": "大碗"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s03_07",
+      "scenarioId": "s03",
+      "kind": "sentence",
+      "audioFile": "audio/s03_07.mp3",
+      "durationSec": 2.19,
+      "sha256": "a55e667d09e953f5caae91c4ffc560c922d0b87ec7cece9ce7217d81765fe4ec",
+      "sourceRef": "HAC115",
+      "sourceTrack": "07-051-055.mp3",
+      "sourceEntry": "7-54",
+      "sourceRangeSec": [
+        32.15,
+        34.34
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "阿明毋敢食肥豬肉。",
+      "pinyin": "aˊ minˇ mˇ gamˋ siid piˇ zuˊ ngiugˋ",
+      "mandarin": "阿明不敢吃肥猪肉。",
+      "listeningTip": "「毋敢」表示“不敢”。两个音连在食前面。",
+      "keywords": [
+        {
+          "hakka": "毋敢",
+          "pinyin": "mˇ gamˋ",
+          "mandarin": "不敢"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s03_08",
+      "scenarioId": "s03",
+      "kind": "sentence",
+      "audioFile": "audio/s03_08.mp3",
+      "durationSec": 2.45,
+      "sha256": "e3c78d996e4679ed7c756c58856ffead010f4ad9544e8e3d8b4db07517978968",
+      "sourceRef": "HAC115",
+      "sourceTrack": "16-001-010.mp3",
+      "sourceEntry": "16-3",
+      "sourceRangeSec": [
+        29.28,
+        31.73
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "做得渟加一杯來無？",
+      "pinyin": "zo dedˋ tinˇ gaˊ idˋ biˊ loiˇ moˇ",
+      "mandarin": "能再倒一杯吗？",
+      "listeningTip": "「做得」表示“可以”。开头问能不能，末尾用無收尾。",
+      "keywords": [
+        {
+          "hakka": "做得",
+          "pinyin": "zo dedˋ",
+          "mandarin": "可以"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s04_01",
+      "scenarioId": "s04",
+      "kind": "sentence",
+      "audioFile": "audio/s04_01.mp3",
+      "durationSec": 2.48,
+      "sha256": "99a82953acc25a76d97d26118cdac79e73ad0e9f22e3cdf831f2faeace65d6c9",
+      "sourceRef": "HAC115",
+      "sourceTrack": "03-021-030.mp3",
+      "sourceEntry": "3-24",
+      "sourceRangeSec": [
+        45.73,
+        48.21
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "阿太還毋會用手機仔。",
+      "pinyin": "aˊ tai hanˇ mˇ voi iung suˋ giˊ eˋ",
+      "mandarin": "曾祖母还不会用手机。",
+      "listeningTip": "「還毋會」表示“还不会”。留意會前面的鼻音否定。",
+      "keywords": [
+        {
+          "hakka": "還毋會",
+          "pinyin": "hanˇ mˇ voi",
+          "mandarin": "还不会"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s04_02",
+      "scenarioId": "s04",
+      "kind": "sentence",
+      "audioFile": "audio/s04_02.mp3",
+      "durationSec": 2.66,
+      "sha256": "9102cfe1bdc58e7c76b131ef8150dc0fb0b20a6f22ff0dd2036a24020dcd7bc0",
+      "sourceRef": "HAC115",
+      "sourceTrack": "06-011-020.mp3",
+      "sourceEntry": "6-13",
+      "sourceRangeSec": [
+        20.12,
+        22.78
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "佢兩姊妹係雙生仔。",
+      "pinyin": "giˇ liongˋ jiˋ moi he sungˊ sangˊ eˋ",
+      "mandarin": "她们姐妹俩是双胞胎。",
+      "listeningTip": "「雙生仔」表示“双胞胎”。听到句尾才知道两人的关系。",
+      "keywords": [
+        {
+          "hakka": "雙生仔",
+          "pinyin": "sungˊ sangˊ eˋ",
+          "mandarin": "双胞胎"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s04_03",
+      "scenarioId": "s04",
+      "kind": "sentence",
+      "audioFile": "audio/s04_03.mp3",
+      "durationSec": 2.67,
+      "sha256": "c9aa2adc068df61ae85821b096a0c6958fd5caeac97c328aa5e2a84795fcc1e3",
+      "sourceRef": "HAC115",
+      "sourceTrack": "06-011-020.mp3",
+      "sourceEntry": "6-14",
+      "sourceRangeSec": [
+        28.3,
+        30.97
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "佢兩兄弟差十歲。",
+      "pinyin": "giˇ liongˋ hiungˊ ti caˊ siib se",
+      "mandarin": "他们兄弟俩相差十岁。",
+      "listeningTip": "「十歲」表示“十岁”。十的尾音收得短促。",
+      "keywords": [
+        {
+          "hakka": "十歲",
+          "pinyin": "siib se",
+          "mandarin": "十岁"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s04_04",
+      "scenarioId": "s04",
+      "kind": "sentence",
+      "audioFile": "audio/s04_04.mp3",
+      "durationSec": 2.92,
+      "sha256": "c26eb61269c823b464e48d2faef1562263c69fa49a94c24668059c80c4c5ee3a",
+      "sourceRef": "HAC115",
+      "sourceTrack": "07-051-055.mp3",
+      "sourceEntry": "7-53",
+      "sourceRangeSec": [
+        23.67,
+        26.59
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "大家圍等圓桌仔食飯。",
+      "pinyin": "tai gaˊ viˇ denˋ ienˇ zogˋ eˋ siid fan",
+      "mandarin": "大家围着圆桌吃饭。",
+      "listeningTip": "「圍等」表示“围着”。等接在动作后表示状态持续。",
+      "keywords": [
+        {
+          "hakka": "圍等",
+          "pinyin": "viˇ denˋ",
+          "mandarin": "围着"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s04_05",
+      "scenarioId": "s04",
+      "kind": "sentence",
+      "audioFile": "audio/s04_05.mp3",
+      "durationSec": 3.19,
+      "sha256": "0ae422438d7ccdb60b272c3fcd9356a42a260664f77b61d04abc2c87b8e37a4e",
+      "sourceRef": "HAC115",
+      "sourceTrack": "07-031-040.mp3",
+      "sourceEntry": "7-40",
+      "sourceRangeSec": [
+        100.51,
+        103.7
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "恁夜吔，你仰還毋睡目？",
+      "pinyin": "anˋ ia eˋ nˇ ngiongˋ hanˇ mˇ soi mugˋ",
+      "mandarin": "这么晚了，你怎么还不睡？",
+      "listeningTip": "「睡目」表示“睡觉”。听到目就把两个音合起来理解。",
+      "keywords": [
+        {
+          "hakka": "睡目",
+          "pinyin": "soi mugˋ",
+          "mandarin": "睡觉"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s04_06",
+      "scenarioId": "s04",
+      "kind": "sentence",
+      "audioFile": "audio/s04_06.mp3",
+      "durationSec": 2.52,
+      "sha256": "1912518f6075b99be36a92deee45b69a9c87aab17ac0228d8b34d835d3720e80",
+      "sourceRef": "HAC115",
+      "sourceTrack": "08-011-020.mp3",
+      "sourceEntry": "8-13",
+      "sourceRangeSec": [
+        26.5,
+        29.02
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "貓仔在屋頂項睡目。",
+      "pinyin": "meu eˋ di vugˋ dangˋ hong soi mugˋ",
+      "mandarin": "猫在屋顶上睡觉。",
+      "listeningTip": "「頂項」表示“上面”。跟在屋后面指出位置。",
+      "keywords": [
+        {
+          "hakka": "頂項",
+          "pinyin": "dangˋ hong",
+          "mandarin": "上面"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s04_07",
+      "scenarioId": "s04",
+      "kind": "sentence",
+      "audioFile": "audio/s04_07.mp3",
+      "durationSec": 3.2,
+      "sha256": "e30fcd6b5a07d76c3ff558a2a250e3d6a07c56f9d3c91361b774ff17d0b14d77",
+      "sourceRef": "HAC115",
+      "sourceTrack": "14-001-002.mp3",
+      "sourceEntry": "14-2",
+      "sourceRangeSec": [
+        26.42,
+        29.62
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "阿公這禮拜做大生日。",
+      "pinyin": "aˊ gungˊ iaˋ liˊ bai zo tai sangˊ ngidˋ",
+      "mandarin": "爷爷这周过大寿。",
+      "listeningTip": "「做大生日」表示“过大寿”。把做和后面的生日连起来听。",
+      "keywords": [
+        {
+          "hakka": "做大生日",
+          "pinyin": "zo tai sangˊ ngidˋ",
+          "mandarin": "过大寿"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s04_08",
+      "scenarioId": "s04",
+      "kind": "sentence",
+      "audioFile": "audio/s04_08.mp3",
+      "durationSec": 2.2,
+      "sha256": "48e05738041d3242c52f2a2ad2c17b5253d833b94cf7599198cdc912b9982452",
+      "sourceRef": "HAC115",
+      "sourceTrack": "17-001-010.mp3",
+      "sourceEntry": "17-1",
+      "sourceRangeSec": [
+        24.11,
+        26.31
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "無人在屋下。",
+      "pinyin": "moˇ nginˇ cai vugˋ kaˊ",
+      "mandarin": "家里没人。",
+      "listeningTip": "「屋下」表示“家”。这里跟房子的上下无关。",
+      "keywords": [
+        {
+          "hakka": "屋下",
+          "pinyin": "vugˋ kaˊ",
+          "mandarin": "家"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s05_01",
+      "scenarioId": "s05",
+      "kind": "sentence",
+      "audioFile": "audio/s05_01.mp3",
+      "durationSec": 3.72,
+      "sha256": "fe395432129098147e6023d6f7e8b685c6267bc32cfe9995956b6e5c9f2ede0f",
+      "sourceRef": "HAC115",
+      "sourceTrack": "07-001-010.mp3",
+      "sourceEntry": "7-8",
+      "sourceRangeSec": [
+        70.49,
+        74.21
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "風搓過後，菜緊來緊貴。",
+      "pinyin": "fungˊ caiˊ go heu coi ginˋ loiˇ ginˋ gui",
+      "mandarin": "台风过后，菜越来越贵。",
+      "listeningTip": "「緊來緊」表示“越来越”。听到两次紧就等后面的变化。",
+      "keywords": [
+        {
+          "hakka": "緊來緊",
+          "pinyin": "ginˋ loiˇ ginˋ",
+          "mandarin": "越来越"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s05_02",
+      "scenarioId": "s05",
+      "kind": "sentence",
+      "audioFile": "audio/s05_02.mp3",
+      "durationSec": 3.11,
+      "sha256": "8e65b7cd50e6df17ff6d511dc70c4bfdfe69d085ce7f77deaefc4846095b375f",
+      "sourceRef": "HAC115",
+      "sourceTrack": "12-001-007.mp3",
+      "sourceEntry": "12-5",
+      "sourceRangeSec": [
+        59.02,
+        62.13
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "這禮拜咖啡買一送一。",
+      "pinyin": "iaˋ liˊ bai gaˊ biˊ maiˊ idˋ sung idˋ",
+      "mandarin": "这周咖啡买一送一。",
+      "listeningTip": "「買」表示“买”。留意两个短促的一。",
+      "keywords": [
+        {
+          "hakka": "買",
+          "pinyin": "maiˊ",
+          "mandarin": "买"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s05_03",
+      "scenarioId": "s05",
+      "kind": "sentence",
+      "audioFile": "audio/s05_03.mp3",
+      "durationSec": 1.72,
+      "sha256": "1ada226fff8dde3aa97c81acd7886617eebe94f23b150c24125e468e9f1bbc41",
+      "sourceRef": "HAC115",
+      "sourceTrack": "15-001-010.mp3",
+      "sourceEntry": "15-6",
+      "sourceRangeSec": [
+        57.87,
+        59.59
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "哪兜係無愛个？",
+      "pinyin": "nai deuˊ he moˇ oi ge",
+      "mandarin": "哪些是不要的？",
+      "listeningTip": "「哪兜」表示“哪些”。第二个音提示复数。",
+      "keywords": [
+        {
+          "hakka": "哪兜",
+          "pinyin": "nai deuˊ",
+          "mandarin": "哪些"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s05_04",
+      "scenarioId": "s05",
+      "kind": "sentence",
+      "audioFile": "audio/s05_04.mp3",
+      "durationSec": 2.92,
+      "sha256": "64bb222c2cde124bbb2ce9ce4829a9ffc46b0c2b168c9fcb3823dccfacfe0837",
+      "sourceRef": "HAC115",
+      "sourceTrack": "16-011-020.mp3",
+      "sourceEntry": "16-13",
+      "sourceRangeSec": [
+        32.58,
+        35.5
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "單仔項寫等八十五號。",
+      "pinyin": "danˊ eˋ hong xiaˋ denˋ badˋ siib ngˋ ho",
+      "mandarin": "单子上写着八十五号。",
+      "listeningTip": "「寫等」表示“写着”。先抓写着再听号码。",
+      "keywords": [
+        {
+          "hakka": "寫等",
+          "pinyin": "xiaˋ denˋ",
+          "mandarin": "写着"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s05_05",
+      "scenarioId": "s05",
+      "kind": "sentence",
+      "audioFile": "audio/s05_05.mp3",
+      "durationSec": 1.65,
+      "sha256": "46ed75a09cb039b220cf4276977cbff124ad55c444aa5de20d7aa5ed3eb2e7c2",
+      "sourceRef": "HAC115",
+      "sourceTrack": "16-011-020.mp3",
+      "sourceEntry": "16-19",
+      "sourceRangeSec": [
+        69.67,
+        71.32
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "兩斤米。",
+      "pinyin": "liongˋ ginˊ miˋ",
+      "mandarin": "两斤米。",
+      "listeningTip": "「兩斤」表示“两斤”。数量之后才说商品。",
+      "keywords": [
+        {
+          "hakka": "兩斤",
+          "pinyin": "liongˋ ginˊ",
+          "mandarin": "两斤"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s05_06",
+      "scenarioId": "s05",
+      "kind": "sentence",
+      "audioFile": "audio/s05_06.mp3",
+      "durationSec": 2.19,
+      "sha256": "0c035f9d0e946fd5793fc77ae48d59ac69f2976413b3824b4c2a60c85739d01e",
+      "sourceRef": "HAC115",
+      "sourceTrack": "16-021-030.mp3",
+      "sourceEntry": "16-27",
+      "sourceRangeSec": [
+        46.76,
+        48.95
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "一盤炒蕹菜。",
+      "pinyin": "idˋ panˇ cauˋ vung coi",
+      "mandarin": "一盘炒空心菜。",
+      "listeningTip": "「蕹菜」表示“空心菜”。听句尾两个音识别菜名。",
+      "keywords": [
+        {
+          "hakka": "蕹菜",
+          "pinyin": "vung coi",
+          "mandarin": "空心菜"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s05_07",
+      "scenarioId": "s05",
+      "kind": "sentence",
+      "audioFile": "audio/s05_07.mp3",
+      "durationSec": 2.23,
+      "sha256": "2ccbba9d438d5a06a91d8586f0dac3bfd797f13acb9fde89bae69d7506d81ba4",
+      "sourceRef": "HAC115",
+      "sourceTrack": "16-031-040.mp3",
+      "sourceEntry": "16-38",
+      "sourceRangeSec": [
+        52.85,
+        55.08
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "一碗豬肝湯。",
+      "pinyin": "idˋ vonˋ zuˊ gonˊ tongˊ",
+      "mandarin": "一碗猪肝汤。",
+      "listeningTip": "「豬肝」表示“猪肝”。从最后的汤往前听食材。",
+      "keywords": [
+        {
+          "hakka": "豬肝",
+          "pinyin": "zuˊ gonˊ",
+          "mandarin": "猪肝"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s05_08",
+      "scenarioId": "s05",
+      "kind": "sentence",
+      "audioFile": "audio/s05_08.mp3",
+      "durationSec": 1.54,
+      "sha256": "24517c5f555e27cc73257943cee6051135cac0683e019f3d4264eb2b5ed181af",
+      "sourceRef": "HAC115",
+      "sourceTrack": "16-011-020.mp3",
+      "sourceEntry": "16-11",
+      "sourceRangeSec": [
+        3.45,
+        4.99
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "一盒餅仔。",
+      "pinyin": "idˋ hab biangˋ eˋ",
+      "mandarin": "一盒饼干。",
+      "listeningTip": "「餅仔」表示“饼干”。仔和前面的饼连读。",
+      "keywords": [
+        {
+          "hakka": "餅仔",
+          "pinyin": "biangˋ eˋ",
+          "mandarin": "饼干"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s06_01",
+      "scenarioId": "s06",
+      "kind": "sentence",
+      "audioFile": "audio/s06_01.mp3",
+      "durationSec": 3.32,
+      "sha256": "37912ae154d98807f74c3b9b5e45349e0df2e4590d93058f6c399825db24eb74",
+      "sourceRef": "HAC115",
+      "sourceTrack": "05-041-050.mp3",
+      "sourceEntry": "5-48",
+      "sourceRangeSec": [
+        73.0,
+        76.32
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "出門在外愛注意安全。",
+      "pinyin": "cudˋ munˇ cai ngoi oi zu i onˊ qionˇ",
+      "mandarin": "出门在外要注意安全。",
+      "listeningTip": "「愛」表示“要”。注意前的一个音表示应当。",
+      "keywords": [
+        {
+          "hakka": "愛",
+          "pinyin": "oi",
+          "mandarin": "要"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s06_02",
+      "scenarioId": "s06",
+      "kind": "sentence",
+      "audioFile": "audio/s06_02.mp3",
+      "durationSec": 2.6,
+      "sha256": "954cbb83b0144a0992f50354b8e78977b685d6d2a915bb8ff5b730e7948307ab",
+      "sourceRef": "HAC115",
+      "sourceTrack": "07-041-050.mp3",
+      "sourceEntry": "7-47",
+      "sourceRangeSec": [
+        66.42,
+        69.02
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "對面新起兩排屋仔。",
+      "pinyin": "dui mien xinˊ hiˋ liongˋ paiˇ vugˋ eˋ",
+      "mandarin": "对面新盖了两排房子。",
+      "listeningTip": "「起」表示“建造”。这里说盖房子。",
+      "keywords": [
+        {
+          "hakka": "起",
+          "pinyin": "hiˋ",
+          "mandarin": "建造"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s06_03",
+      "scenarioId": "s06",
+      "kind": "sentence",
+      "audioFile": "audio/s06_03.mp3",
+      "durationSec": 1.5,
+      "sha256": "50088751fc74058e3b30f2c928d38daaf8ec5be329717c5600690ce31871151e",
+      "sourceRef": "HAC115",
+      "sourceTrack": "11-001-010.mp3",
+      "sourceEntry": "11-1",
+      "sourceRangeSec": [
+        16.47,
+        17.97
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "坐巴士。",
+      "pinyin": "coˊ ba siiˋ",
+      "mandarin": "坐公交车。",
+      "listeningTip": "「巴士」表示“公交车”。先听坐再分辨交通工具。",
+      "keywords": [
+        {
+          "hakka": "巴士",
+          "pinyin": "ba siiˋ",
+          "mandarin": "公交车"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s06_04",
+      "scenarioId": "s06",
+      "kind": "sentence",
+      "audioFile": "audio/s06_04.mp3",
+      "durationSec": 2.02,
+      "sha256": "b7fce83d78b73574ad83e83f24bab0a04d0e131194d149ab269025a14a766f61",
+      "sourceRef": "HAC115",
+      "sourceTrack": "11-001-010.mp3",
+      "sourceEntry": "11-2",
+      "sourceRangeSec": [
+        27.92,
+        29.94
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "坐飛行機。",
+      "pinyin": "coˊ fiˊ hangˇ giˊ",
+      "mandarin": "坐飞机。",
+      "listeningTip": "「飛行機」表示“飞机”。比普通话飞机多一个行。",
+      "keywords": [
+        {
+          "hakka": "飛行機",
+          "pinyin": "fiˊ hangˇ giˊ",
+          "mandarin": "飞机"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s06_05",
+      "scenarioId": "s06",
+      "kind": "sentence",
+      "audioFile": "audio/s06_05.mp3",
+      "durationSec": 2.9,
+      "sha256": "2479a26d94e52164e45944d4c840c3c6574bb4c763db86afb3e897646dc48889",
+      "sourceRef": "HAC115",
+      "sourceTrack": "11-001-010.mp3",
+      "sourceEntry": "11-3",
+      "sourceRangeSec": [
+        35.76,
+        38.66
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "阿哥昨晡日牽新車仔。",
+      "pinyin": "aˊ goˊ coˊ buˊ ngidˋ kienˊ xinˊ caˊ eˋ",
+      "mandarin": "哥哥昨天提了新车。",
+      "listeningTip": "「牽」表示“提车”。车前的这个动作指把车领回来。",
+      "keywords": [
+        {
+          "hakka": "牽",
+          "pinyin": "kienˊ",
+          "mandarin": "提车"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s06_06",
+      "scenarioId": "s06",
+      "kind": "sentence",
+      "audioFile": "audio/s06_06.mp3",
+      "durationSec": 2.97,
+      "sha256": "3642996f6a26fb3c466f7dbf7a491a92fdb0a29ae4a500ad64538eb42f494a26",
+      "sourceRef": "HAC115",
+      "sourceTrack": "11-001-010.mp3",
+      "sourceEntry": "11-4",
+      "sourceRangeSec": [
+        44.97,
+        47.94
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "騎自行車愛注意車仔。",
+      "pinyin": "kiˇ cii hangˇ caˊ oi zu i caˊ eˋ",
+      "mandarin": "骑自行车要注意来往车辆。",
+      "listeningTip": "「車仔」表示“车子”。对比前后两个车字。",
+      "keywords": [
+        {
+          "hakka": "車仔",
+          "pinyin": "caˊ eˋ",
+          "mandarin": "车子"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s06_07",
+      "scenarioId": "s06",
+      "kind": "sentence",
+      "audioFile": "audio/s06_07.mp3",
+      "durationSec": 2.94,
+      "sha256": "08cc42b076fa3d548316d9ce978eca3a1c5bf7016abeb8aeeb8fa9a033fa6903",
+      "sourceRef": "HAC115",
+      "sourceTrack": "16-011-020.mp3",
+      "sourceEntry": "16-18",
+      "sourceRangeSec": [
+        62.25,
+        65.19
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "兩禮拜去一到臺北。",
+      "pinyin": "liongˋ liˊ bai hi idˋ do toiˇ bedˋ",
+      "mandarin": "每两周去一次台北。",
+      "listeningTip": "「一到」表示“一次”。去后面的到用来计次。",
+      "keywords": [
+        {
+          "hakka": "一到",
+          "pinyin": "idˋ do",
+          "mandarin": "一次"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s06_08",
+      "scenarioId": "s06",
+      "kind": "sentence",
+      "audioFile": "audio/s06_08.mp3",
+      "durationSec": 3.39,
+      "sha256": "b2bd1af956284f99b041a1f060612fe85524fd4b6884f5e19375c5a759058847",
+      "sourceRef": "HAC115",
+      "sourceTrack": "18-011-020.mp3",
+      "sourceEntry": "18-14",
+      "sourceRangeSec": [
+        48.89,
+        52.28
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "對這片向東行就會到。",
+      "pinyin": "dui iaˋ pien hiong dungˊ hangˇ qiu voi do",
+      "mandarin": "从这边往东走就到了。",
+      "listeningTip": "「對這片」表示“从这边”。开头三个音交代起点。",
+      "keywords": [
+        {
+          "hakka": "對這片",
+          "pinyin": "dui iaˋ pien",
+          "mandarin": "从这边"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s07_01",
+      "scenarioId": "s07",
+      "kind": "sentence",
+      "audioFile": "audio/s07_01.mp3",
+      "durationSec": 1.89,
+      "sha256": "eb78b01a2ba6fd0f960b059314e33508a9c0684b4a2f17ef4211980f9e87b21a",
+      "sourceRef": "HAC115",
+      "sourceTrack": "04-001-008.mp3",
+      "sourceEntry": "4-1",
+      "sourceRangeSec": [
+        16.09,
+        17.98
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "熱到緊出汗。",
+      "pinyin": "ngied do ginˋ cudˋ hon",
+      "mandarin": "热得一直冒汗。",
+      "listeningTip": "「出汗」表示“冒汗”。熱的开头带鼻音。",
+      "keywords": [
+        {
+          "hakka": "出汗",
+          "pinyin": "cudˋ hon",
+          "mandarin": "冒汗"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s07_02",
+      "scenarioId": "s07",
+      "kind": "sentence",
+      "audioFile": "audio/s07_02.mp3",
+      "durationSec": 3.63,
+      "sha256": "99d1ddf5cea4a1c82b870c0d3e984705c91e1f0f1ed8b2412e4f63001c19a4e6",
+      "sourceRef": "HAC115",
+      "sourceTrack": "06-021-030.mp3",
+      "sourceEntry": "6-30",
+      "sourceRangeSec": [
+        67.04,
+        70.67
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "轉烏陰吔，怕會變天哩喲。",
+      "pinyin": "zonˋ vuˊ imˊ eˋ pa voi bien tienˊ leˋ ioˊ",
+      "mandarin": "天阴了，恐怕要变天了。",
+      "listeningTip": "「怕會」表示“恐怕会”。两个音提示后面是推测。",
+      "keywords": [
+        {
+          "hakka": "怕會",
+          "pinyin": "pa voi",
+          "mandarin": "恐怕会"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s07_03",
+      "scenarioId": "s07",
+      "kind": "sentence",
+      "audioFile": "audio/s07_03.mp3",
+      "durationSec": 3.69,
+      "sha256": "e81974a03e943cddccf37fe4ddd40c9f9dbf91dd8aad04f3b8a3fc1407fadd75",
+      "sourceRef": "HAC115",
+      "sourceTrack": "07-031-040.mp3",
+      "sourceEntry": "7-35",
+      "sourceRangeSec": [
+        47.2,
+        50.89
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "天時恁寒，愛加著一領衫。",
+      "pinyin": "tienˊ siiˇ anˋ honˇ oi gaˊ zogˋ idˋ liangˊ samˊ",
+      "mandarin": "天气这么冷，要多穿一件衣服。",
+      "listeningTip": "「一領衫」表示“一件衣服”。領是衣服的量词。",
+      "keywords": [
+        {
+          "hakka": "一領衫",
+          "pinyin": "idˋ liangˊ samˊ",
+          "mandarin": "一件衣服"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s07_04",
+      "scenarioId": "s07",
+      "kind": "sentence",
+      "audioFile": "audio/s07_04.mp3",
+      "durationSec": 3.32,
+      "sha256": "607b04d2a9a76316463782a33be4b8fadfa989f6f334472415d24e4be2ff0673",
+      "sourceRef": "HAC115",
+      "sourceTrack": "09-001-010.mp3",
+      "sourceEntry": "9-7",
+      "sourceRangeSec": [
+        94.75,
+        98.07
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "落大雨吔，你有帶遮仔無？",
+      "pinyin": "log tai iˋ eˋ nˇ iuˊ dai zaˊ eˋ moˇ",
+      "mandarin": "下大雨了，你带伞了吗？",
+      "listeningTip": "「遮仔」表示“伞”。听句末的無判断是在问有没有。",
+      "keywords": [
+        {
+          "hakka": "遮仔",
+          "pinyin": "zaˊ eˋ",
+          "mandarin": "伞"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s07_05",
+      "scenarioId": "s07",
+      "kind": "sentence",
+      "audioFile": "audio/s07_05.mp3",
+      "durationSec": 2.07,
+      "sha256": "48d4cd6491d17b597bc23095e53f7c2634f860097f3e5ca64be9f3ca133ddc4f",
+      "sourceRef": "HAC115",
+      "sourceTrack": "09-001-010.mp3",
+      "sourceEntry": "9-8",
+      "sourceRangeSec": [
+        102.13,
+        104.2
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "天頂無麼个雲。",
+      "pinyin": "tienˊ dangˋ moˇ maˋ ge iunˇ",
+      "mandarin": "天上没什么云。",
+      "listeningTip": "「天頂」表示“天上”。第二个音表示上方。",
+      "keywords": [
+        {
+          "hakka": "天頂",
+          "pinyin": "tienˊ dangˋ",
+          "mandarin": "天上"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s07_06",
+      "scenarioId": "s07",
+      "kind": "sentence",
+      "audioFile": "audio/s07_06.mp3",
+      "durationSec": 1.96,
+      "sha256": "ac56614d99e3afd46f8c28e0f0bebd55aa505b6fa3447ed57ad360e6a73072eb",
+      "sourceRef": "HAC115",
+      "sourceTrack": "18-011-020.mp3",
+      "sourceEntry": "18-15",
+      "sourceRangeSec": [
+        59.86,
+        61.82
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "今晡日會落雨。",
+      "pinyin": "gimˊ buˊ ngidˋ voi log iˋ",
+      "mandarin": "今天会下雨。",
+      "listeningTip": "「落雨」表示“下雨”。听到落再判断降水。",
+      "keywords": [
+        {
+          "hakka": "落雨",
+          "pinyin": "log iˋ",
+          "mandarin": "下雨"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s07_07",
+      "scenarioId": "s07",
+      "kind": "sentence",
+      "audioFile": "audio/s07_07.mp3",
+      "durationSec": 2.48,
+      "sha256": "869932cc0bf6e1df753f060f36a9830fd04c91e7ef386558bae7a8c483ee51ee",
+      "sourceRef": "HAC115",
+      "sourceTrack": "18-031-040.mp3",
+      "sourceEntry": "18-35",
+      "sourceRangeSec": [
+        46.22,
+        48.7
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "今晡日吹南風。",
+      "pinyin": "gimˊ buˊ ngidˋ coiˊ namˇ fungˊ",
+      "mandarin": "今天刮南风。",
+      "listeningTip": "「今晡日」表示“今天”。开头三个音合起来表示今天。",
+      "keywords": [
+        {
+          "hakka": "今晡日",
+          "pinyin": "gimˊ buˊ ngidˋ",
+          "mandarin": "今天"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s07_08",
+      "scenarioId": "s07",
+      "kind": "sentence",
+      "audioFile": "audio/s07_08.mp3",
+      "durationSec": 3.9,
+      "sha256": "902d44a8bcd707d8fc9643c51ee7245ea0c88d7433d09f79f43216fc30eb898f",
+      "sourceRef": "HAC115",
+      "sourceTrack": "04-001-008.mp3",
+      "sourceEntry": "4-2",
+      "sourceRangeSec": [
+        21.86,
+        25.76
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "無風無雨，無可能放尞啦！",
+      "pinyin": "moˇ fungˊ moˇ iˋ moˇ koˋ nenˇ biong liau laˊ",
+      "mandarin": "没风没雨，不可能放假啦！",
+      "listeningTip": "「放尞」表示“放假”。先数三个無再听结论。",
+      "keywords": [
+        {
+          "hakka": "放尞",
+          "pinyin": "biong liau",
+          "mandarin": "放假"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s08_01",
+      "scenarioId": "s08",
+      "kind": "sentence",
+      "audioFile": "audio/s08_01.mp3",
+      "durationSec": 2.87,
+      "sha256": "0985abdf86efa4127adb83d4906d2083dccbe43a878b46402f787fe55b1954cb",
+      "sourceRef": "HAC115",
+      "sourceTrack": "02-011-017.mp3",
+      "sourceEntry": "2-16",
+      "sourceRangeSec": [
+        49.69,
+        52.56
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "你想清楚，正同𠊎講。",
+      "pinyin": "nˇ xiongˋ qinˊ cuˋ zang tungˇ ngaiˇ gongˋ",
+      "mandarin": "你想清楚了再跟我说。",
+      "listeningTip": "「正」表示“再”。听到正就进入下一步。",
+      "keywords": [
+        {
+          "hakka": "正",
+          "pinyin": "zang",
+          "mandarin": "再"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s08_02",
+      "scenarioId": "s08",
+      "kind": "sentence",
+      "audioFile": "audio/s08_02.mp3",
+      "durationSec": 2.59,
+      "sha256": "aa47a6153c08335df918966c2a49d6b933d5567ec0d36090c378bb4491638765",
+      "sourceRef": "HAC115",
+      "sourceTrack": "05-031-040.mp3",
+      "sourceEntry": "5-32",
+      "sourceRangeSec": [
+        11.72,
+        14.31
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "輕輕仔放，莫恁大力。",
+      "pinyin": "kiangˊ kiangˊ eˋ biong mog anˋ tai lid",
+      "mandarin": "轻轻放，别那么用力。",
+      "listeningTip": "「大力」表示“用力”。前面的莫表示劝阻。",
+      "keywords": [
+        {
+          "hakka": "大力",
+          "pinyin": "tai lid",
+          "mandarin": "用力"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s08_03",
+      "scenarioId": "s08",
+      "kind": "sentence",
+      "audioFile": "audio/s08_03.mp3",
+      "durationSec": 3.54,
+      "sha256": "ceb5fd54e060724e834d79135cd6d215b920e4cdaf982ec0250bb80b20fcf1d8",
+      "sourceRef": "HAC115",
+      "sourceTrack": "05-031-040.mp3",
+      "sourceEntry": "5-40",
+      "sourceRangeSec": [
+        106.79,
+        110.33
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "愛同人好好講，毋好冤家。",
+      "pinyin": "oi tungˇ nginˇ hoˋ hoˋ gongˋ mˇ hoˋ ienˊ gaˊ",
+      "mandarin": "要好好跟人说，别吵架。",
+      "listeningTip": "「冤家」表示“吵架”。这里表示动作。",
+      "keywords": [
+        {
+          "hakka": "冤家",
+          "pinyin": "ienˊ gaˊ",
+          "mandarin": "吵架"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s08_04",
+      "scenarioId": "s08",
+      "kind": "sentence",
+      "audioFile": "audio/s08_04.mp3",
+      "durationSec": 3.13,
+      "sha256": "2d7dc50f34a5dce9524f5e5188761e1f71fe9830eaee22bb51948cc9003dc61b",
+      "sourceRef": "HAC115",
+      "sourceTrack": "11-011-012.mp3",
+      "sourceEntry": "11-12",
+      "sourceRangeSec": [
+        16.74,
+        19.87
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "有事情就打電話分阿銘。",
+      "pinyin": "iuˊ sii qinˇ qiu daˋ tien fa bunˊ aˊ minˇ",
+      "mandarin": "有事就打电话给阿铭。",
+      "listeningTip": "「分」表示“给”。人名前的这个音引出接收者。",
+      "keywords": [
+        {
+          "hakka": "分",
+          "pinyin": "bunˊ",
+          "mandarin": "给"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s08_05",
+      "scenarioId": "s08",
+      "kind": "sentence",
+      "audioFile": "audio/s08_05.mp3",
+      "durationSec": 2.16,
+      "sha256": "62385b8ce5058f974ff32361ef7787622708046bc6d28eb0fda3a11cf3321a79",
+      "sourceRef": "HAC115",
+      "sourceTrack": "13-021-023.mp3",
+      "sourceEntry": "13-23",
+      "sourceRangeSec": [
+        24.65,
+        26.81
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "同學莫冤家。",
+      "pinyin": "tungˇ hog mog ienˊ gaˊ",
+      "mandarin": "同学之间别吵架。",
+      "listeningTip": "「莫」表示“别”。夹在称呼和动作之间。",
+      "keywords": [
+        {
+          "hakka": "莫",
+          "pinyin": "mog",
+          "mandarin": "别"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s08_06",
+      "scenarioId": "s08",
+      "kind": "sentence",
+      "audioFile": "audio/s08_06.mp3",
+      "durationSec": 3.08,
+      "sha256": "a4a1af86b53086245551a9484def4f90c9483ca44ff5d9e7a61def95fe2b7ed2",
+      "sourceRef": "HAC115",
+      "sourceTrack": "17-011-020.mp3",
+      "sourceEntry": "17-12",
+      "sourceRangeSec": [
+        17.83,
+        20.91
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "這毋係厥个，係吾个。",
+      "pinyin": "iaˋ mˇ he giaˊ ge he ngaˊ ge",
+      "mandarin": "这不是他的，是我的。",
+      "listeningTip": "「毋係」表示“不是”。对比后半句少了哪个鼻音。",
+      "keywords": [
+        {
+          "hakka": "毋係",
+          "pinyin": "mˇ he",
+          "mandarin": "不是"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s08_07",
+      "scenarioId": "s08",
+      "kind": "sentence",
+      "audioFile": "audio/s08_07.mp3",
+      "durationSec": 2.71,
+      "sha256": "051843809d999577cde5edfbc4e9fccc11fdf641842bdc7577ea787c638dd0d3",
+      "sourceRef": "HAC115",
+      "sourceTrack": "18-031-040.mp3",
+      "sourceEntry": "18-31",
+      "sourceRangeSec": [
+        4.84,
+        7.55
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "你這下麼个都毋使想。",
+      "pinyin": "nˇ iaˋ haˊ maˋ ge du mˇ siiˋ xiongˋ",
+      "mandarin": "你现在什么都不用想。",
+      "listeningTip": "「這下」表示“现在”。开头的时间词要连起来听。",
+      "keywords": [
+        {
+          "hakka": "這下",
+          "pinyin": "iaˋ haˊ",
+          "mandarin": "现在"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s08_08",
+      "scenarioId": "s08",
+      "kind": "sentence",
+      "audioFile": "audio/s08_08.mp3",
+      "durationSec": 1.87,
+      "sha256": "168b9782b2fe2327ec42b4e0dfcaaadacd4b3920cc681d12d16b520c42dd465b",
+      "sourceRef": "HAC115",
+      "sourceTrack": "05-041-050.mp3",
+      "sourceEntry": "5-43",
+      "sourceRangeSec": [
+        18.22,
+        20.09
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "這題數學恁難。",
+      "pinyin": "iaˋ tiˇ su hog anˋ nanˇ",
+      "mandarin": "这道数学题真难。",
+      "listeningTip": "「恁」表示“这么”。放在难前面加强语气。",
+      "keywords": [
+        {
+          "hakka": "恁",
+          "pinyin": "anˋ",
+          "mandarin": "这么"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s09_00",
+      "scenarioId": "s09",
+      "kind": "dialogue",
+      "audioFile": "audio/s09_00.mp3",
+      "durationSec": 1.67,
+      "sha256": "5082f756bb17be1e49b313d1970373abb1da6e55f62e129a9a49408b8c5384f7",
+      "sourceRef": "HAC115",
+      "sourceTrack": "03-031-040.mp3",
+      "sourceEntry": "3-31",
+      "sourceRangeSec": [
+        3.58,
+        5.25
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "你幾多點愛來？",
+      "pinyin": "nˇ gidˋ doˊ diamˋ oi loiˇ",
+      "mandarin": "你几点要来？",
+      "listeningTip": "「幾多」问数量，这里接「點」就是问几点。留意口语中幾的短促收尾。",
+      "keywords": [
+        {
+          "hakka": "幾多點",
+          "pinyin": "gidˋ doˊ diamˋ",
+          "mandarin": "几点"
+        }
+      ],
+      "difficulty": 1,
+      "dialogueGroupId": "arrival",
+      "speaker": "A"
+    },
+    {
+      "id": "s09_01",
+      "scenarioId": "s09",
+      "kind": "dialogue",
+      "audioFile": "audio/s09_01.mp3",
+      "durationSec": 1.78,
+      "sha256": "015f77a634981048b3090b72f6f23aa17eb104aa427fa86369db6a801648d54c",
+      "sourceRef": "HAC115",
+      "sourceTrack": "16-001-010.mp3",
+      "sourceEntry": "16-5",
+      "sourceRangeSec": [
+        43.13,
+        44.91
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "下晝兩點。",
+      "pinyin": "haˊ zu liongˋ diamˋ",
+      "mandarin": "下午两点。",
+      "listeningTip": "「下晝」表示“下午”。先听时段再听钟点。",
+      "keywords": [
+        {
+          "hakka": "下晝",
+          "pinyin": "haˊ zu",
+          "mandarin": "下午"
+        }
+      ],
+      "difficulty": 1,
+      "dialogueGroupId": "arrival",
+      "speaker": "B"
+    },
+    {
+      "id": "s09_02",
+      "scenarioId": "s09",
+      "kind": "sentence",
+      "audioFile": "audio/s09_02.mp3",
+      "durationSec": 3.85,
+      "sha256": "4d96d46ecefbccb08f5b76d9a6a32bf068486b78344b138e443aa14974bacf87",
+      "sourceRef": "HAC115",
+      "sourceTrack": "16-021-030.mp3",
+      "sourceEntry": "16-23",
+      "sourceRangeSec": [
+        12.49,
+        16.34
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "佢兩公婆愛去泰國尞五日。",
+      "pinyin": "giˇ liongˋ gungˊ poˇ oi hi tai guedˋ liau ngˋ ngidˋ",
+      "mandarin": "他们夫妻俩要去泰国玩五天。",
+      "listeningTip": "「尞」表示“玩”。这个音后面接天数。",
+      "keywords": [
+        {
+          "hakka": "尞",
+          "pinyin": "liau",
+          "mandarin": "玩"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "s09_03",
+      "scenarioId": "s09",
+      "kind": "sentence",
+      "audioFile": "audio/s09_03.mp3",
+      "durationSec": 1.93,
+      "sha256": "6622a291fa2891d89937bce0028a1734143bc5dd6bc170478480294c6c5695b8",
+      "sourceRef": "HAC115",
+      "sourceTrack": "17-011-020.mp3",
+      "sourceEntry": "17-15",
+      "sourceRangeSec": [
+        44.08,
+        46.01
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "愛等到哪久？",
+      "pinyin": "oi denˋ do nai giuˋ",
+      "mandarin": "要等到什么时候？",
+      "listeningTip": "「哪久」表示“什么时候”。疑问词在句尾。",
+      "keywords": [
+        {
+          "hakka": "哪久",
+          "pinyin": "nai giuˋ",
+          "mandarin": "什么时候"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s09_04",
+      "scenarioId": "s09",
+      "kind": "sentence",
+      "audioFile": "audio/s09_04.mp3",
+      "durationSec": 2.54,
+      "sha256": "05f2daefd362451b3cb5b3cffe00138e2b2be6e3fa13cc3abe64d1eaa6ecd5f7",
+      "sourceRef": "HAC115",
+      "sourceTrack": "18-001-010.mp3",
+      "sourceEntry": "18-4",
+      "sourceRangeSec": [
+        52.54,
+        55.08
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "拜一有英文課。",
+      "pinyin": "bai idˋ iuˊ inˊ vunˇ ko",
+      "mandarin": "星期一有英语课。",
+      "listeningTip": "「拜一」表示“星期一”。星期可以缩成一个拜。",
+      "keywords": [
+        {
+          "hakka": "拜一",
+          "pinyin": "bai idˋ",
+          "mandarin": "星期一"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s09_05",
+      "scenarioId": "s09",
+      "kind": "sentence",
+      "audioFile": "audio/s09_05.mp3",
+      "durationSec": 2.45,
+      "sha256": "dc112ba07cd03d8d838c7d1a63515bc425a6ba0915144315039d9dde5b275dd1",
+      "sourceRef": "HAC115",
+      "sourceTrack": "18-021-030.mp3",
+      "sourceEntry": "18-21",
+      "sourceRangeSec": [
+        5.42,
+        7.87
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "下晝來去打球仔。",
+      "pinyin": "haˊ zu loiˇ hi daˋ kiuˇ eˋ",
+      "mandarin": "下午一起去打球吧。",
+      "listeningTip": "「來去」表示“一起去”。连读时常用来提议。",
+      "keywords": [
+        {
+          "hakka": "來去",
+          "pinyin": "loiˇ hi",
+          "mandarin": "一起去"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s09_06",
+      "scenarioId": "s09",
+      "kind": "sentence",
+      "audioFile": "audio/s09_06.mp3",
+      "durationSec": 2.3,
+      "sha256": "8d351056ee8111fb304df3478ccc3ddbed54defce19021c36d4f70abc8c7b38c",
+      "sourceRef": "HAC115",
+      "sourceTrack": "18-041-050.mp3",
+      "sourceEntry": "18-45",
+      "sourceRangeSec": [
+        60.26,
+        62.56
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "天光日愛上班。",
+      "pinyin": "tienˊ gongˊ ngidˋ oi songˊ banˊ",
+      "mandarin": "明天要上班。",
+      "listeningTip": "「天光日」表示“明天”。别只听天光，等最后的日。",
+      "keywords": [
+        {
+          "hakka": "天光日",
+          "pinyin": "tienˊ gongˊ ngidˋ",
+          "mandarin": "明天"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s09_07",
+      "scenarioId": "s09",
+      "kind": "sentence",
+      "audioFile": "audio/s09_07.mp3",
+      "durationSec": 3.6,
+      "sha256": "6e2858684c92c9519df4825beaf49c46e14703f554adf51fe9d4a6eb7a44b11d",
+      "sourceRef": "HAC115",
+      "sourceTrack": "18-011-020.mp3",
+      "sourceEntry": "18-16",
+      "sourceRangeSec": [
+        71.96,
+        75.56
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "吾表妹今年十八歲。",
+      "pinyin": "ngaˊ biauˋ moi gimˊ ngienˇ siib badˋ se",
+      "mandarin": "我表妹今年十八岁。",
+      "listeningTip": "「今年」表示“今年”。后面紧跟年龄。",
+      "keywords": [
+        {
+          "hakka": "今年",
+          "pinyin": "gimˊ ngienˇ",
+          "mandarin": "今年"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s09_08",
+      "scenarioId": "s09",
+      "kind": "sentence",
+      "audioFile": "audio/s09_08.mp3",
+      "durationSec": 2.2,
+      "sha256": "4ff776ebbc519931578a02376ec77fadf09aa31ffdc4284fce90a00f4d582f11",
+      "sourceRef": "HAC115",
+      "sourceTrack": "16-021-030.mp3",
+      "sourceEntry": "16-24",
+      "sourceRangeSec": [
+        21.91,
+        24.11
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "暑假有兩隻月。",
+      "pinyin": "cuˋ gaˋ iuˊ liongˋ zagˋ ngied",
+      "mandarin": "暑假有两个月。",
+      "listeningTip": "「隻」表示“个”。数字和月份之间是量词。",
+      "keywords": [
+        {
+          "hakka": "隻",
+          "pinyin": "zagˋ",
+          "mandarin": "个"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "s10_01",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_01.mp3",
+      "durationSec": 0.96,
+      "sha256": "d52e8c697618f67fbc39b3760999807b0236d452a36b0fc43ebbc46c697db704",
+      "sourceRef": "HAC115",
+      "sourceTrack": "15-001-010.mp3",
+      "sourceEntry": "15-10",
+      "sourceRangeSec": [
+        83.49,
+        84.45
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "𠊎",
+      "pinyin": "ngaiˇ",
+      "mandarin": "我",
+      "listeningTip": "起音像普通话后鼻韵尾移到了开头。",
+      "keywords": [
+        {
+          "hakka": "𠊎",
+          "pinyin": "ngaiˇ",
+          "mandarin": "我"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_02",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_02.mp3",
+      "durationSec": 0.81,
+      "sha256": "d1c9d967f6718abb46ff98c9aec8e71e029308b809bc6b60377b7d79037411bd",
+      "sourceRef": "HAC115",
+      "sourceTrack": "15-001-010.mp3",
+      "sourceEntry": "15-8",
+      "sourceRangeSec": [
+        74.07,
+        74.88
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "你",
+      "pinyin": "nˇ",
+      "mandarin": "你",
+      "listeningTip": "这里只有一个鼻音，也可听到ngiˇ。",
+      "keywords": [
+        {
+          "hakka": "你",
+          "pinyin": "nˇ",
+          "mandarin": "你"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_03",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_03.mp3",
+      "durationSec": 1.06,
+      "sha256": "317e80e8ca8ef1f339f0a0a0602135a315b98ae51d8648f13815c5b7021128bf",
+      "sourceRef": "HAC115",
+      "sourceTrack": "15-001-010.mp3",
+      "sourceEntry": "15-3",
+      "sourceRangeSec": [
+        32.46,
+        33.52
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "佢",
+      "pinyin": "giˇ",
+      "mandarin": "他或她",
+      "listeningTip": "先听清短短的gi再找动作。",
+      "keywords": [
+        {
+          "hakka": "佢",
+          "pinyin": "giˇ",
+          "mandarin": "他或她"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_04",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_04.mp3",
+      "durationSec": 1.05,
+      "sha256": "b88330b6c764009f5bd779ff6e4d4a7d3cdbf1beea10cc4e519b935950b7c952",
+      "sourceRef": "HAC115",
+      "sourceTrack": "15-001-010.mp3",
+      "sourceEntry": "15-4",
+      "sourceRangeSec": [
+        37.9,
+        38.95
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "厥",
+      "pinyin": "giaˊ",
+      "mandarin": "他的或她的",
+      "listeningTip": "跟佢对比，韵母多了a。",
+      "keywords": [
+        {
+          "hakka": "厥",
+          "pinyin": "giaˊ",
+          "mandarin": "他的或她的"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_05",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_05.mp3",
+      "durationSec": 1.03,
+      "sha256": "0778a05c26722781d88f89a3c803f866e6516ae1e69f089fcfa8257a8e06e1a8",
+      "sourceRef": "HAC115",
+      "sourceTrack": "15-001-010.mp3",
+      "sourceEntry": "15-9",
+      "sourceRangeSec": [
+        80.41,
+        81.44
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "吾",
+      "pinyin": "ngaˊ",
+      "mandarin": "我的",
+      "listeningTip": "和𠊎相比少了末尾的i。",
+      "keywords": [
+        {
+          "hakka": "吾",
+          "pinyin": "ngaˊ",
+          "mandarin": "我的"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_06",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_06.mp3",
+      "durationSec": 1.11,
+      "sha256": "cb5d31595094a36f22e92ea04d06cd2969d1ede7f140c3288289e69fafcdc685",
+      "sourceRef": "HAC115",
+      "sourceTrack": "15-011-015.mp3",
+      "sourceEntry": "15-12",
+      "sourceRangeSec": [
+        18.56,
+        19.67
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "若",
+      "pinyin": "ngiaˊ",
+      "mandarin": "你的",
+      "listeningTip": "和吾相比中间多了i。",
+      "keywords": [
+        {
+          "hakka": "若",
+          "pinyin": "ngiaˊ",
+          "mandarin": "你的"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_07",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_07.mp3",
+      "durationSec": 0.89,
+      "sha256": "8ed69f6b21af52c9e903bf75b2e67806246329afb02953b1bf0b50a9715b6cc4",
+      "sourceRef": "HAC115",
+      "sourceTrack": "15-001-010.mp3",
+      "sourceEntry": "15-5",
+      "sourceRangeSec": [
+        43.59,
+        44.48
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "這",
+      "pinyin": "iaˋ",
+      "mandarin": "这",
+      "listeningTip": "注意开头的滑音。",
+      "keywords": [
+        {
+          "hakka": "這",
+          "pinyin": "iaˋ",
+          "mandarin": "这"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_08",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_08.mp3",
+      "durationSec": 0.82,
+      "sha256": "686dd0487581892d6428cd10fd3f6d158d80bec88428bd073840430933edb723",
+      "sourceRef": "HAC115",
+      "sourceTrack": "15-001-010.mp3",
+      "sourceEntry": "15-2",
+      "sourceRangeSec": [
+        21.42,
+        22.24
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "該",
+      "pinyin": "ge",
+      "mandarin": "那",
+      "listeningTip": "和指近处的這对照听。",
+      "keywords": [
+        {
+          "hakka": "該",
+          "pinyin": "ge",
+          "mandarin": "那"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_09",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_09.mp3",
+      "durationSec": 1.09,
+      "sha256": "db98a1c032a161ffecefcea90e2a5e60f29f9b0720e14fafccf5e9166d9b832f",
+      "sourceRef": "HAC115",
+      "sourceTrack": "15-001-010.mp3",
+      "sourceEntry": "15-7",
+      "sourceRangeSec": [
+        61.97,
+        63.06
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "哪位",
+      "pinyin": "nai vi",
+      "mandarin": "哪里",
+      "listeningTip": "问地点时把两个音连起来认。",
+      "keywords": [
+        {
+          "hakka": "哪位",
+          "pinyin": "nai vi",
+          "mandarin": "哪里"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_10",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_10.mp3",
+      "durationSec": 1.17,
+      "sha256": "a1e4cf6478b3a267400c2c8e15e9961fed7b4bbdd46caac5b3a1e345063b5655",
+      "sourceRef": "HAC115",
+      "sourceTrack": "15-011-015.mp3",
+      "sourceEntry": "15-13",
+      "sourceRangeSec": [
+        26.07,
+        27.24
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "自家",
+      "pinyin": "qidˋ gaˊ",
+      "mandarin": "自己",
+      "listeningTip": "这里用口语读法，第一音收得很快。",
+      "keywords": [
+        {
+          "hakka": "自家",
+          "pinyin": "qidˋ gaˊ",
+          "mandarin": "自己"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_11",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_11.mp3",
+      "durationSec": 0.89,
+      "sha256": "a02e628bebbf3dfb7ef13beff8427ae83f595cb2f5d3262fc46adef6224e87de",
+      "sourceRef": "HAC115",
+      "sourceTrack": "17-001-010.mp3",
+      "sourceEntry": "17-6",
+      "sourceRangeSec": [
+        67.54,
+        68.43
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "係",
+      "pinyin": "he",
+      "mandarin": "是",
+      "listeningTip": "判断句常用，先听清h开头。",
+      "keywords": [
+        {
+          "hakka": "係",
+          "pinyin": "he",
+          "mandarin": "是"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_12",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_12.mp3",
+      "durationSec": 0.93,
+      "sha256": "b2faef734d2b9d2d728bdbfed3fa71dbd86a30c0fdfa5baf2c8cb994af1d70fe",
+      "sourceRef": "HAC115",
+      "sourceTrack": "17-011-020.mp3",
+      "sourceEntry": "17-11",
+      "sourceRangeSec": [
+        2.18,
+        3.11
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "毋",
+      "pinyin": "mˇ",
+      "mandarin": "不",
+      "listeningTip": "双唇闭合发鼻音，跟你区分。",
+      "keywords": [
+        {
+          "hakka": "毋",
+          "pinyin": "mˇ",
+          "mandarin": "不"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_13",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_13.mp3",
+      "durationSec": 0.82,
+      "sha256": "3a094eed8cef928a243bbf0c17aab072bb5f8d45e86f00537f3665bff3706994",
+      "sourceRef": "HAC115",
+      "sourceTrack": "17-011-020.mp3",
+      "sourceEntry": "17-14",
+      "sourceRangeSec": [
+        32.81,
+        33.63
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "無",
+      "pinyin": "moˇ",
+      "mandarin": "没有",
+      "listeningTip": "拖出o音，句尾也能用来提问。",
+      "keywords": [
+        {
+          "hakka": "無",
+          "pinyin": "moˇ",
+          "mandarin": "没有"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_14",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_14.mp3",
+      "durationSec": 0.89,
+      "sha256": "aafb5a86a7c32b27f8592c9c608817dbb902478b58eecf363c560c4a7e23ff16",
+      "sourceRef": "HAC115",
+      "sourceTrack": "18-021-030.mp3",
+      "sourceEntry": "18-27",
+      "sourceRangeSec": [
+        101.98,
+        102.87
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "有",
+      "pinyin": "iuˊ",
+      "mandarin": "有",
+      "listeningTip": "和無交替听，判断有无。",
+      "keywords": [
+        {
+          "hakka": "有",
+          "pinyin": "iuˊ",
+          "mandarin": "有"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_15",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_15.mp3",
+      "durationSec": 1.18,
+      "sha256": "b14de456a6959391ed4a4810fb107fa7a3beb10939547e4bf885982e160362b4",
+      "sourceRef": "HAC115",
+      "sourceTrack": "18-031-040.mp3",
+      "sourceEntry": "18-31",
+      "sourceRangeSec": [
+        2.56,
+        3.74
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "毋使",
+      "pinyin": "mˇ siiˋ",
+      "mandarin": "不用",
+      "listeningTip": "先听否定鼻音再听使。",
+      "keywords": [
+        {
+          "hakka": "毋使",
+          "pinyin": "mˇ siiˋ",
+          "mandarin": "不用"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_16",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_16.mp3",
+      "durationSec": 0.92,
+      "sha256": "ec19c0633ecadccdab45bb5502c150a6776548272dc8fe2a49ce9a44b481fb5b",
+      "sourceRef": "HAC115",
+      "sourceTrack": "17-011-020.mp3",
+      "sourceEntry": "17-18",
+      "sourceRangeSec": [
+        69.77,
+        70.69
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "會",
+      "pinyin": "voi",
+      "mandarin": "会",
+      "listeningTip": "前面加毋就变成不会。",
+      "keywords": [
+        {
+          "hakka": "會",
+          "pinyin": "voi",
+          "mandarin": "会"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_17",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_17.mp3",
+      "durationSec": 0.84,
+      "sha256": "a6785b087b8700639e72ee0d92647497d7d2dc192b3803780beb42375b74f66c",
+      "sourceRef": "HAC115",
+      "sourceTrack": "02-011-017.mp3",
+      "sourceEntry": "2-14",
+      "sourceRangeSec": [
+        32.67,
+        33.51
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "愛",
+      "pinyin": "oi",
+      "mandarin": "要",
+      "listeningTip": "放在动作前常表示想要或需要。",
+      "keywords": [
+        {
+          "hakka": "愛",
+          "pinyin": "oi",
+          "mandarin": "要"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_18",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_18.mp3",
+      "durationSec": 0.76,
+      "sha256": "e4d8507568b32b1bbe0c85b0e6356937bc38041a9a8f8f10cf335d984b2caf74",
+      "sourceRef": "HAC115",
+      "sourceTrack": "03-031-040.mp3",
+      "sourceEntry": "3-40",
+      "sourceRangeSec": [
+        107.89,
+        108.65
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "食",
+      "pinyin": "siid",
+      "mandarin": "吃",
+      "listeningTip": "末尾突然收住，也能表示喝。",
+      "keywords": [
+        {
+          "hakka": "食",
+          "pinyin": "siid",
+          "mandarin": "吃"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_19",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_19.mp3",
+      "durationSec": 0.75,
+      "sha256": "e63883ce0a530ff5b47d6bcd0f5013d43301f844f35bfd362b59fad7bbc73e3d",
+      "sourceRef": "HAC115",
+      "sourceTrack": "03-011-020.mp3",
+      "sourceEntry": "3-15",
+      "sourceRangeSec": [
+        58.98,
+        59.73
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "講",
+      "pinyin": "gongˋ",
+      "mandarin": "说",
+      "listeningTip": "留意末尾的鼻音。",
+      "keywords": [
+        {
+          "hakka": "講",
+          "pinyin": "gongˋ",
+          "mandarin": "说"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_20",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_20.mp3",
+      "durationSec": 0.84,
+      "sha256": "1c8b67536189e66c72167d48ea94bc758c429b3b334efb540a99a1f3609669e4",
+      "sourceRef": "HAC115",
+      "sourceTrack": "03-011-020.mp3",
+      "sourceEntry": "3-19",
+      "sourceRangeSec": [
+        105.56,
+        106.4
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "行",
+      "pinyin": "hangˇ",
+      "mandarin": "走",
+      "listeningTip": "表示步行时听清开头的h。",
+      "keywords": [
+        {
+          "hakka": "行",
+          "pinyin": "hangˇ",
+          "mandarin": "走"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_21",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_21.mp3",
+      "durationSec": 0.87,
+      "sha256": "7ebaea9389b4535586935982f6453cdc85aecbc85e5cfe947936652e485a0d2c",
+      "sourceRef": "HAC115",
+      "sourceTrack": "03-021-030.mp3",
+      "sourceEntry": "3-22",
+      "sourceRangeSec": [
+        9.7,
+        10.57
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "去",
+      "pinyin": "hi",
+      "mandarin": "去",
+      "listeningTip": "注意开头的h。",
+      "keywords": [
+        {
+          "hakka": "去",
+          "pinyin": "hi",
+          "mandarin": "去"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_22",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_22.mp3",
+      "durationSec": 0.82,
+      "sha256": "7493189eb58f9d33ca9d9124136dbf897e7c6e7be8dd5eb70cfecd2c308c1384",
+      "sourceRef": "HAC115",
+      "sourceTrack": "03-031-040.mp3",
+      "sourceEntry": "3-31",
+      "sourceRangeSec": [
+        2.15,
+        2.97
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "來",
+      "pinyin": "loiˇ",
+      "mandarin": "来",
+      "listeningTip": "对比普通话来，听韵母oi。",
+      "keywords": [
+        {
+          "hakka": "來",
+          "pinyin": "loiˇ",
+          "mandarin": "来"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_23",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_23.mp3",
+      "durationSec": 0.99,
+      "sha256": "f8ffae2d825cbb5914e1aa0edf24eedbc72732405e7d4cb10d0dd1ac0b361876",
+      "sourceRef": "HAC115",
+      "sourceTrack": "03-021-030.mp3",
+      "sourceEntry": "3-28",
+      "sourceRangeSec": [
+        92.99,
+        93.98
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "看",
+      "pinyin": "kon",
+      "mandarin": "看",
+      "listeningTip": "听清末尾的n。",
+      "keywords": [
+        {
+          "hakka": "看",
+          "pinyin": "kon",
+          "mandarin": "看"
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "s10_24",
+      "scenarioId": "s10",
+      "kind": "word",
+      "audioFile": "audio/s10_24.mp3",
+      "durationSec": 0.92,
+      "sha256": "5c9d57952cde3e12568a69328866bdb3deab9d772cd43a85b018d7a88323693e",
+      "sourceRef": "HAC115",
+      "sourceTrack": "12-001-007.mp3",
+      "sourceEntry": "12-5",
+      "sourceRangeSec": [
+        57.23,
+        58.15
+      ],
+      "dialect": "四县腔",
+      "hakkaText": "買",
+      "pinyin": "maiˊ",
+      "mandarin": "买",
+      "listeningTip": "跟普通话买相似，注意上扬的调子。",
+      "keywords": [
+        {
+          "hakka": "買",
+          "pinyin": "maiˊ",
+          "mandarin": "买"
+        }
+      ],
+      "difficulty": 1
+    }
+  ]
+}
