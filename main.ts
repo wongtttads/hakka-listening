@@ -338,7 +338,7 @@ function act(command: string) {
     case "answer":
       if (answers[index]) return;
       answers.push(opts[n]);
-      if (opts[n] !== c.mandarin) save(c, 1);
+      if (c && opts[n] !== c.mandarin) save(c, 1);
       break;
     case "next":
       stop();
